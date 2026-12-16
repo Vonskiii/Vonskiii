@@ -13,7 +13,7 @@
 - **Active Directory**
   - [Preparing Active Directory Infrastructure](https://github.com/Vonskiii/configure-ad.git)
   - [Configuring Active Directory](https://github.com/Vonskiii/Azure-AD_OnPrem-Lab.git)
-  - [Group Policy and User Management](PROJECT_URL)
+  - [Group Policy and User Management](https://github.com/Vonskiii/Configuring-GPO-and-unlocking-users-accounts-resetting-passwords.git)
 
 - **Network File Shares and Permissions**
   - [Network File Shares and Permissions Lab](PROJECT_URL)
