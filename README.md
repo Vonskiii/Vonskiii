@@ -16,7 +16,7 @@
   - [Group Policy and User Management](https://github.com/Vonskiii/Configuring-GPO-and-unlocking-users-accounts-resetting-passwords.git)
 
 - **Network File Shares and Permissions**
-  - [Network File Shares and Permissions Lab](PROJECT_URL)
+  - [Network File Shares and Permissions Lab](https://github.com/Vonskiii/Network-File-Shares-and-Permissions.git)
 
 ---
 
