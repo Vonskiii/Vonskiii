@@ -11,7 +11,7 @@
   - [Ticket Lifecycle Examples](https://github.com/Vonskiii/ticket-lifecycle.git)
 
 - **Active Directory**
-  - [Preparing Active Directory Infrastructure](PROJECT_URL)
+  - [Preparing Active Directory Infrastructure](https://github.com/Vonskiii/configure-ad.git)
   - [Configuring Active Directory](PROJECT_URL)
   - [Group Policy and User Management](PROJECT_URL)
 
