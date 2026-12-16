@@ -7,7 +7,7 @@
 
 - **osTicket (Help Desk Ticketing System)**
   - [Prerequisites and Installation](https://github.com/Vonskiii/osticket-prereqs.git)
-  - [Post-Installation Configuration](PROJECT_URL)
+  - [Post-Installation Configuration](https://github.com/Vonskiii/post-install-config.git)
   - [Ticket Lifecycle Examples](PROJECT_URL)
 
 - **Active Directory**
