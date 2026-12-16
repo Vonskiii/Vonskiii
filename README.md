@@ -6,7 +6,7 @@
 ## 👨‍💻 Information Technology Projects:
 
 - **osTicket (Help Desk Ticketing System)**
-  - [Prerequisites and Installation](PROJECT_URL)
+  - [Prerequisites and Installation](https://github.com/Vonskiii/osticket-prereqs.git)
   - [Post-Installation Configuration](PROJECT_URL)
   - [Ticket Lifecycle Examples](PROJECT_URL)
 
