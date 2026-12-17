@@ -22,4 +22,6 @@
 
 ## 🔗 Connect with me:
 
+[<img align="left" alt="Josh | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
+
 [Linkedin]: www.linkedin.com/in/devon-smith-b71757301
