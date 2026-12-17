@@ -22,4 +22,4 @@
 
 ## 🔗 Connect with me:
 
-[LinkedIn] www.linkedin.com/in/devon-smith-b71757301
+[Linkedin]: www.linkedin.com/in/devon-smith-b71757301
