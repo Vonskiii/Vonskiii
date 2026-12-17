@@ -1,5 +1,5 @@
 
-# Hi, I'm [Devon], an IT Professional
+# Hi, I'm Devon, an IT Professional
 
 ---
 
@@ -22,4 +22,4 @@
 
 ## 🔗 Connect with me:
 
-[LinkedIn](LINKEDIN_URL)
+[LinkedIn](www.linkedin.com/in/devon-smith-b71757301)
